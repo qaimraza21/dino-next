@@ -40,5 +40,4 @@ npm run lint
 ```bash
 app/
 components/
-public/
 ```
